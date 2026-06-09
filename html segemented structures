@@ -1,0 +1,316 @@
+
+HTML
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>John Doe | Web Developer Portfolio</title>
+
+    <meta
+        name="description"
+        content="Professional portfolio of John Doe showcasing web development projects, skills, and contact information."
+    >
+
+    <meta
+        name="keywords"
+        content="Portfolio, Web Developer, Frontend Developer, HTML, CSS, JavaScript"
+    >
+
+    <meta name="author" content="John Doe">
+
+    <meta property="og:title" content="John Doe Portfolio">
+    <meta property="og:description" content="Explore projects and skills of John Doe.">
+    <meta property="og:type" content="website">
+
+    <link rel="canonical" href="https://www.example.com/">
+</head>
+
+<body>
+
+    <!-- Skip Link -->
+    <a href="#main-content" class="skip-link">
+        Skip to main content
+    </a>
+
+    <header role="banner">
+        <h1>John Doe</h1>
+        <p>Frontend Web Developer</p>
+
+        <nav aria-label="Primary Navigation">
+            <ul>
+                <li><a href="index.html" aria-current="page">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="projects.html">Projects</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main id="main-content">
+
+        <section aria-labelledby="hero-heading">
+            <h2 id="hero-heading">Welcome</h2>
+            <p>
+                Building accessible, responsive and modern web applications.
+            </p>
+        </section>
+
+        <section aria-labelledby="skills-heading">
+            <h2 id="skills-heading">Skills</h2>
+
+            <ul>
+                <li>HTML5</li>
+                <li>CSS3</li>
+                <li>JavaScript</li>
+                <li>React</li>
+                <li>Accessibility (WCAG)</li>
+            </ul>
+        </section>
+
+        <section aria-labelledby="featured-projects-heading">
+            <h2 id="featured-projects-heading">Featured Projects</h2>
+
+            <article>
+                <h3>E-Commerce Platform</h3>
+                <p>
+                    Accessible online shopping experience with responsive design.
+                </p>
+            </article>
+
+            <article>
+                <h3>Task Management App</h3>
+                <p>
+                    Productivity application built with modern frontend technologies.
+                </p>
+            </article>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2026 John Doe. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>
+about.html
+HTML
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>About | John Doe</title>
+
+    <meta
+        name="description"
+        content="Learn more about John Doe, experience, skills and professional background."
+    >
+</head>
+
+<body>
+
+<header>
+    <h1>About Me</h1>
+
+    <nav aria-label="Primary Navigation">
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html" aria-current="page">About</a></li>
+            <li><a href="projects.html">Projects</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+</header>
+
+<main>
+
+    <section aria-labelledby="bio-heading">
+        <h2 id="bio-heading">Biography</h2>
+
+        <p>
+            Experienced web developer focused on accessibility,
+            performance and user-centered design.
+        </p>
+    </section>
+
+    <section aria-labelledby="experience-heading">
+        <h2 id="experience-heading">Experience</h2>
+
+        <article>
+            <h3>Frontend Developer</h3>
+            <p>Developed scalable and accessible web applications.</p>
+        </article>
+    </section>
+
+</main>
+
+<footer>
+    <p>&copy; 2026 John Doe</p>
+</footer>
+
+</body>
+</html>
+
+
+HTML
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Projects | John Doe</title>
+
+    <meta
+        name="description"
+        content="Portfolio projects demonstrating web development expertise."
+    >
+</head>
+
+<body>
+
+<header>
+    <h1>Projects</h1>
+
+    <nav aria-label="Primary Navigation">
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="projects.html" aria-current="page">Projects</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+</header>
+
+<main>
+
+    <section aria-labelledby="projects-heading">
+        <h2 id="projects-heading">Portfolio Projects</h2>
+
+        <article>
+            <h3>Portfolio Website</h3>
+            <p>Accessible portfolio built using semantic HTML5.</p>
+        </article>
+
+        <article>
+            <h3>Dashboard Application</h3>
+            <p>Interactive dashboard with responsive design.</p>
+        </article>
+
+    </section>
+
+</main>
+
+<footer>
+    <p>&copy; 2026 John Doe</p>
+</footer>
+
+</body>
+</html>
+
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Contact | John Doe</title>
+
+    <meta
+        name="description"
+        content="Contact John Doe for web development opportunities."
+    >
+</head>
+
+<body>
+
+<header>
+    <h1>Contact</h1>
+
+    <nav aria-label="Primary Navigation">
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="projects.html">Projects</a></li>
+            <li><a href="contact.html" aria-current="page">Contact</a></li>
+        </ul>
+    </nav>
+</header>
+
+<main>
+
+    <section aria-labelledby="contact-heading">
+        <h2 id="contact-heading">Get in Touch</h2>
+
+        <form
+            action="#"
+            method="post"
+            aria-label="Contact Form"
+        >
+
+            <div>
+                <label for="name">Full Name</label>
+                <input
+                    type="text"
+                    id="name"
+                    name="name"
+                    required
+                    autocomplete="name"
+                >
+            </div>
+
+            <div>
+                <label for="email">Email Address</label>
+                <input
+                    type="email"
+                    id="email"
+                    name="email"
+                    required
+                    autocomplete="email"
+                >
+            </div>
+
+            <div>
+                <label for="subject">Subject</label>
+                <input
+                    type="text"
+                    id="subject"
+                    name="subject"
+                    required
+                >
+            </div>
+
+            <div>
+                <label for="message">Message</label>
+                <textarea
+                    id="message"
+                    name="message"
+                    rows="6"
+                    required
+                ></textarea>
+            </div>
+
+            <button type="submit">
+                Send Message
+            </button>
+
+        </form>
+    </section>
+
+</main>
+
+<footer>
+    <p>&copy; 2026 John Doe</p>
+</footer>
+
+</body>
+</html>
